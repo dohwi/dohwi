@@ -7,3 +7,7 @@
     </picture>
   </a>
 </div>
+
+<p align="center">
+  <a href="https://github.com/dohwi/pipaya"><img src="https://raw.githubusercontent.com/dohwi/pipaya/main/client/public/brand/stable/mark.png" alt="" width="24" height="24" /> pipaya</a>
+</p>
